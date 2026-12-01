@@ -25,7 +25,11 @@ This repository contains the KiCad schematic and a short bench test video. No fi
 
 ## Demo
 
-https://github.com/user-attachments/assets/6d769964-86e5-4e35-bd6b-88cc5686931c
+
+
+https://github.com/user-attachments/assets/a4f8d256-a4e9-4caa-a155-bcf6845f083d
+
+
 
 
 ## Notes
