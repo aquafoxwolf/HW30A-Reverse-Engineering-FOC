@@ -10,7 +10,7 @@ This repository contains the KiCad schematic and a short bench test video. No fi
 ## What was done
 
 1. **PCB reverse engineering**  
-   Traced the HW30A board in KiCad (`kicad/esc.kicad_sch`), including the 3-phase MOSFET bridge (`Q_NMOS_GSD` + `MMBT3904` gate drive stages), the onboard 5V regulators (`L78L05` / `LM1117-5.0`), and the stock Nuvoton `MS51FB9AE` pinout.
+   Traced the HW30A board in KiCad (`esc.kicad_sch`), including the 3-phase MOSFET bridge (`Q_NMOS_GSD` + `MMBT3904` gate drive stages), the onboard 5V regulators (`L78L05` / `LM1117-5.0`), and the stock Nuvoton `MS51FB9AE` pinout.
 
 2. **MCU removal & ESP32 wiring**  
    - Removed the stock Nuvoton `MS51FB9AE` microcontroller from the PCB.
@@ -20,7 +20,7 @@ This repository contains the KiCad schematic and a short bench test video. No fi
 
 ## Repository contents
 
-- `kicad/` — KiCad 8 project and reverse-engineered schematic (`esc.kicad_sch`)
+- `esc.kicad_sch` — KiCad reverse-engineered schematic
 - `demo.mp4` — Bench test of the modified HW30A + ESP32 with AS5600 magnetic encoder driving a brushless motor (A2217) with SimpleFOC library in torque mode
 
 ## Demo
